@@ -1,0 +1,1 @@
+class Habit { final String name; final List<HabitEntry> habitEntries; Habit( this.name, { List<HabitEntry>? habitEntries, }) : habitEntries = habitEntries ?? []; }
